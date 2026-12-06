@@ -1,0 +1,301 @@
+id,title,level,city,salary_eur,skills
+1,Data Analyst,senior,Riga,4350,statistics;python;numpy;power bi;sql;excel
+2,Data Engineer,mid,Berlin,2450,sql;aws;airflow;python
+3,Backend Developer,senior,Vilnius,4150,kafka;git;python
+4,Data Analyst,mid,Remote,2550,power bi;pandas;numpy
+5,Frontend Developer,junior,Warsaw,1100,html;javascript;css;git
+6,ML Engineer,mid,Vilnius,2350,scikit-learn;pytorch;sql;pandas;numpy
+7,Frontend Developer,mid,Warsaw,2200,typescript;css;react;git
+8,Data Analyst,mid,Vilnius,2600,python;power bi;excel
+9,Data Analyst,junior,Warsaw,1150,excel;python;statistics;pandas;sql;numpy
+10,Backend Developer,senior,Tallinn,3550,spring;java;python;rest;git
+11,ML Engineer,mid,Warsaw,2250,pandas;docker;scikit-learn;sql;python;numpy
+12,Backend Developer,junior,Riga,1600,sql;postgresql;git;django;spring
+13,Frontend Developer,mid,Remote,2250,react;git;angular;css;rest
+14,Data Engineer,senior,Remote,2300,sql;pandas;kafka;docker
+15,Frontend Developer,junior,Berlin,1200,css;react;javascript;typescript
+16,Data Analyst,senior,Warsaw,4250,excel;statistics;power bi
+17,Data Engineer,mid,Vilnius,2700,pandas;docker;airflow
+18,Data Engineer,junior,Berlin,1400,python;pandas;kafka;aws;sql
+19,Backend Developer,senior,Tallinn,4250,java;postgresql;git
+20,DevOps Engineer,mid,Warsaw,2800,kubernetes;python;linux
+21,Data Engineer,mid,Remote,2400,spark;python;docker
+22,Frontend Developer,mid,Riga,2850,html;typescript;rest;css
+23,DevOps Engineer,junior,Vilnius,1550,terraform;git;aws
+24,DevOps Engineer,mid,Remote,2400,linux;terraform;kubernetes;ci/cd;git
+25,Frontend Developer,junior,Tallinn,1350,html;rest;javascript;git;react;typescript
+26,Data Engineer,senior,Warsaw,4900,docker;python;sql;kafka;pandas
+27,Frontend Developer,mid,Remote,2850,javascript;angular;html;react;rest;css
+28,Frontend Developer,mid,Riga,2850,git;rest;html;react
+29,ML Engineer,mid,Remote,3050,docker;python;numpy;pytorch;sql;pandas
+30,Frontend Developer,mid,Riga,3250,html;typescript;css;rest;git;javascript
+31,ML Engineer,mid,Vilnius,2550,scikit-learn;numpy;docker;python
+32,DevOps Engineer,junior,Berlin,1550,aws;docker;ci/cd;git;linux;terraform
+33,DevOps Engineer,mid,Berlin,3050,aws;terraform;python;docker
+34,Backend Developer,mid,Remote,2100,sql;kafka;spring;docker
+35,Backend Developer,mid,Vilnius,2650,django;kafka;spring;git;python
+36,Data Analyst,junior,Riga,1350,power bi;excel;numpy
+37,Backend Developer,mid,Tallinn,3150,docker;spring;django;kafka
+38,DevOps Engineer,senior,Warsaw,3650,git;kubernetes;linux;docker
+39,Data Engineer,junior,Vilnius,1450,kafka;python;sql;spark
+40,ML Engineer,mid,Remote,1750,numpy;pandas;sql;scikit-learn;python
+41,Backend Developer,mid,Tallinn,2250,sql;postgresql;kafka;rest;django;docker
+42,Data Analyst,junior,Remote,1500,python;pandas;power bi;excel;sql
+43,Backend Developer,mid,Tallinn,2750,django;java;kafka;git;spring
+44,Data Analyst,junior,Warsaw,1350,pandas;sql;excel;numpy
+45,Frontend Developer,mid,Riga,2800,html;javascript;react;git;typescript;angular
+46,ML Engineer,junior,Riga,1250,python;pytorch;numpy;sql;docker
+47,Data Engineer,junior,Vilnius,1550,aws;pandas;sql;python;docker;kafka
+48,Frontend Developer,senior,Tallinn,3900,angular;react;rest;css;typescript
+49,Data Analyst,senior,Riga,2600,python;numpy;statistics;sql;pandas
+50,ML Engineer,senior,Remote,4200,docker;scikit-learn;pytorch;sql;pandas;numpy
+51,Frontend Developer,senior,Vilnius,5650,angular;git;html;typescript;rest
+52,Backend Developer,junior,Warsaw,1350,git;sql;python;spring;rest
+53,DevOps Engineer,mid,Riga,2700,linux;ci/cd;aws;docker;git
+54,Data Analyst,mid,Vilnius,2850,power bi;pandas;sql;python;numpy
+55,Data Analyst,junior,Riga,1300,excel;python;numpy;pandas;power bi
+56,Backend Developer,junior,Warsaw,1250,sql;git;python
+57,Backend Developer,junior,Berlin,1650,java;django;sql;rest
+58,Data Engineer,mid,Remote,2150,spark;pandas;docker;aws;sql;python
+59,DevOps Engineer,mid,Remote,2750,docker;python;ci/cd;terraform
+60,ML Engineer,junior,Riga,1050,python;numpy;pandas
+61,Data Engineer,senior,Riga,3700,python;docker;aws
+62,Data Engineer,senior,Warsaw,3350,sql;docker;kafka
+63,Data Analyst,senior,Warsaw,3600,sql;statistics;numpy;power bi;pandas
+64,Backend Developer,mid,Tallinn,2200,python;postgresql;java;docker;spring
+65,Data Analyst,mid,Remote,2850,power bi;numpy;sql;python;statistics
+66,Backend Developer,mid,Riga,2700,docker;django;kafka;postgresql;git;rest
+67,DevOps Engineer,junior,Warsaw,1000,git;docker;aws
+68,Data Analyst,mid,Remote,2750,python;power bi;numpy;sql
+69,DevOps Engineer,junior,Vilnius,1600,aws;terraform;ci/cd;python;git
+70,Data Engineer,senior,Warsaw,3350,kafka;python;sql;pandas;airflow;spark
+71,Data Engineer,junior,Tallinn,1500,kafka;spark;airflow;pandas
+72,Data Analyst,senior,Remote,4350,sql;statistics;python
+73,Data Analyst,junior,Tallinn,1800,excel;numpy;power bi
+74,Backend Developer,junior,Tallinn,1600,docker;sql;postgresql
+75,Data Engineer,mid,Berlin,2800,docker;kafka;airflow;python
+76,DevOps Engineer,junior,Warsaw,1100,docker;ci/cd;linux
+77,DevOps Engineer,mid,Tallinn,2200,git;docker;terraform;kubernetes;ci/cd
+78,Data Analyst,mid,Berlin,2650,excel;statistics;sql;pandas;power bi
+79,ML Engineer,mid,Berlin,1850,docker;numpy;python;sql
+80,Frontend Developer,mid,Vilnius,2550,rest;angular;typescript;css;html
+81,Backend Developer,junior,Riga,1350,rest;postgresql;kafka
+82,ML Engineer,senior,Tallinn,4750,scikit-learn;docker;pytorch;numpy;sql;pandas
+83,Backend Developer,mid,Remote,2900,sql;django;postgresql;python;kafka
+84,Data Engineer,mid,Berlin,2350,python;sql;pandas;airflow;aws
+85,Data Engineer,junior,Riga,1700,pandas;airflow;sql;python;docker;aws
+86,ML Engineer,mid,Berlin,3450,python;pytorch;sql;docker;scikit-learn;pandas
+87,Backend Developer,mid,Berlin,2850,sql;docker;git;rest;python
+88,Frontend Developer,mid,Warsaw,2750,javascript;rest;css;react
+89,Data Analyst,senior,Remote,4600,excel;power bi;sql;statistics
+90,Data Analyst,junior,Tallinn,1400,excel;statistics;numpy;python
+91,Frontend Developer,mid,Riga,2300,angular;rest;javascript;react;git
+92,Data Analyst,mid,Tallinn,2850,sql;excel;numpy
+93,Frontend Developer,junior,Vilnius,1600,css;git;react;javascript
+94,Frontend Developer,mid,Vilnius,2450,react;angular;javascript
+95,Backend Developer,senior,Tallinn,2950,git;python;django;java
+96,ML Engineer,junior,Vilnius,1650,numpy;pandas;sql
+97,ML Engineer,senior,Tallinn,4000,python;pandas;scikit-learn;docker;numpy;pytorch
+98,Backend Developer,mid,Tallinn,2600,django;postgresql;git
+99,Data Analyst,senior,Warsaw,4200,python;numpy;excel;sql;power bi;pandas
+100,Backend Developer,mid,Warsaw,2900,git;python;kafka;django
+101,Backend Developer,senior,Tallinn,4400,docker;postgresql;java
+102,Data Analyst,senior,Tallinn,3650,pandas;statistics;numpy
+103,Data Analyst,junior,Warsaw,850,python;sql;numpy
+104,Data Analyst,senior,Remote,4200,sql;excel;numpy;python;pandas;power bi
+105,Frontend Developer,mid,Vilnius,2200,html;angular;react;css;javascript
+106,Frontend Developer,mid,Tallinn,2550,rest;css;git
+107,Frontend Developer,senior,Warsaw,4200,typescript;react;css
+108,ML Engineer,senior,Berlin,4100,numpy;sql;scikit-learn;pytorch
+109,ML Engineer,junior,Tallinn,1350,sql;pandas;docker
+110,ML Engineer,junior,Berlin,1550,numpy;sql;docker;pytorch;python;scikit-learn
+111,Frontend Developer,junior,Riga,1500,css;typescript;rest;html;git;react
+112,Backend Developer,junior,Vilnius,1100,spring;rest;python;sql
+113,Backend Developer,junior,Remote,1100,java;rest;sql;postgresql
+114,Backend Developer,junior,Riga,1150,postgresql;python;rest;sql;java
+115,Frontend Developer,senior,Tallinn,4250,angular;git;javascript
+116,Frontend Developer,mid,Berlin,2200,angular;javascript;rest
+117,Data Engineer,junior,Remote,1500,kafka;docker;aws
+118,Frontend Developer,mid,Riga,2950,git;react;html;rest;angular
+119,Data Analyst,mid,Vilnius,2800,excel;numpy;python;pandas;statistics
+120,Backend Developer,mid,Berlin,3150,git;java;django;postgresql
+121,Data Analyst,mid,Riga,2050,sql;python;statistics;numpy
+122,DevOps Engineer,mid,Berlin,1900,aws;kubernetes;git;ci/cd;python
+123,Frontend Developer,senior,Riga,3600,git;angular;typescript
+124,Data Engineer,junior,Warsaw,1750,sql;docker;aws;pandas;kafka;spark
+125,DevOps Engineer,senior,Vilnius,4300,aws;terraform;kubernetes;docker;linux;git
+126,Frontend Developer,senior,Remote,4450,javascript;css;html;rest
+127,Data Analyst,junior,Warsaw,1100,power bi;statistics;pandas;excel;sql;python
+128,DevOps Engineer,mid,Warsaw,2850,docker;terraform;linux
+129,Frontend Developer,mid,Riga,2850,react;git;angular;html;javascript;css
+130,Data Engineer,mid,Riga,2850,python;docker;sql
+131,ML Engineer,junior,Riga,1150,python;pytorch;scikit-learn
+132,Backend Developer,senior,Tallinn,3100,postgresql;sql;spring
+133,Frontend Developer,mid,Berlin,2600,typescript;git;react;css
+134,Data Analyst,senior,Berlin,3600,sql;pandas;power bi;excel;python;numpy
+135,DevOps Engineer,junior,Tallinn,1250,docker;kubernetes;python;linux;ci/cd
+136,Data Engineer,junior,Warsaw,1250,sql;kafka;aws;python;spark
+137,DevOps Engineer,mid,Tallinn,2950,terraform;git;ci/cd
+138,Data Analyst,mid,Warsaw,2050,power bi;sql;pandas;numpy;python
+139,Frontend Developer,junior,Berlin,1350,css;git;rest
+140,ML Engineer,senior,Vilnius,4850,docker;python;numpy
+141,Data Analyst,mid,Riga,2650,excel;power bi;pandas;python;numpy;sql
+142,Backend Developer,junior,Warsaw,1700,docker;java;rest;kafka;django
+143,DevOps Engineer,junior,Vilnius,1400,linux;aws;terraform;git
+144,ML Engineer,junior,Remote,1400,python;docker;numpy
+145,Data Analyst,mid,Berlin,2300,python;numpy;power bi;pandas;excel
+146,ML Engineer,mid,Warsaw,2250,python;sql;docker;pytorch
+147,Frontend Developer,junior,Vilnius,900,typescript;javascript;css
+148,Data Engineer,junior,Riga,1200,spark;aws;pandas;python;docker;airflow
+149,ML Engineer,senior,Vilnius,4750,scikit-learn;sql;docker
+150,Frontend Developer,senior,Remote,4400,angular;html;javascript;git;react
+151,ML Engineer,senior,Tallinn,4150,docker;python;pandas;scikit-learn;pytorch
+152,Data Analyst,mid,Tallinn,2100,python;power bi;numpy;sql
+153,Frontend Developer,senior,Vilnius,4350,react;html;rest;typescript
+154,Data Engineer,senior,Remote,3600,pandas;kafka;aws;python;docker;sql
+155,Frontend Developer,mid,Riga,2350,angular;rest;css;html;javascript
+156,Backend Developer,junior,Riga,1300,rest;sql;python;spring
+157,Frontend Developer,mid,Tallinn,3050,typescript;html;javascript
+158,Frontend Developer,senior,Vilnius,4300,git;javascript;typescript
+159,Frontend Developer,junior,Vilnius,1200,typescript;git;html
+160,Backend Developer,senior,Tallinn,3450,docker;rest;django;postgresql
+161,Backend Developer,mid,Berlin,1800,python;rest;django;git;docker
+162,ML Engineer,junior,Remote,1350,python;scikit-learn;pytorch;sql;numpy;pandas
+163,Backend Developer,mid,Riga,2850,java;docker;sql;postgresql
+164,Backend Developer,mid,Berlin,2600,spring;sql;kafka
+165,Data Analyst,senior,Remote,4000,power bi;sql;pandas;statistics;numpy
+166,Backend Developer,mid,Warsaw,2800,rest;kafka;java
+167,Data Engineer,senior,Warsaw,3600,kafka;docker;python
+168,DevOps Engineer,mid,Berlin,2800,linux;git;kubernetes;terraform;docker;ci/cd
+169,Data Analyst,mid,Vilnius,2450,statistics;power bi;pandas;sql;excel;numpy
+170,Frontend Developer,mid,Vilnius,2300,angular;react;git;css
+171,ML Engineer,junior,Vilnius,1450,docker;pandas;pytorch;sql
+172,Data Analyst,senior,Vilnius,4450,sql;statistics;python
+173,Data Engineer,junior,Riga,1350,aws;docker;spark;airflow
+174,Data Analyst,junior,Berlin,1450,excel;python;statistics;numpy;sql;power bi
+175,ML Engineer,junior,Vilnius,1350,numpy;pandas;pytorch
+176,Data Engineer,mid,Vilnius,2550,airflow;docker;kafka;aws;sql;spark
+177,ML Engineer,junior,Tallinn,1300,pandas;sql;python;scikit-learn;pytorch;numpy
+178,Data Engineer,mid,Remote,2050,kafka;aws;docker
+179,Frontend Developer,senior,Remote,3950,javascript;angular;git;rest;css
+180,Frontend Developer,mid,Remote,2850,rest;css;typescript
+181,Data Engineer,mid,Berlin,2800,docker;airflow;pandas;kafka;sql
+182,Backend Developer,mid,Riga,2550,python;docker;django;postgresql;git
+183,Backend Developer,junior,Vilnius,1600,rest;docker;java;spring;sql;postgresql
+184,Data Engineer,mid,Warsaw,2400,spark;kafka;python;sql
+185,ML Engineer,mid,Berlin,2250,sql;numpy;pandas;scikit-learn
+186,ML Engineer,junior,Warsaw,1400,pandas;numpy;sql;scikit-learn;pytorch;docker
+187,ML Engineer,junior,Tallinn,1200,sql;docker;pandas
+188,Data Engineer,mid,Warsaw,3000,docker;sql;spark
+189,Backend Developer,junior,Riga,1400,sql;django;rest;spring;docker
+190,ML Engineer,junior,Vilnius,1400,pytorch;numpy;docker
+191,Data Engineer,mid,Riga,2100,airflow;pandas;aws;sql
+192,ML Engineer,senior,Warsaw,3400,numpy;scikit-learn;sql;python;pandas
+193,ML Engineer,senior,Berlin,4300,pandas;scikit-learn;numpy
+194,Backend Developer,mid,Berlin,2200,spring;postgresql;kafka;java
+195,DevOps Engineer,senior,Remote,3200,aws;python;git
+196,Data Analyst,senior,Tallinn,4150,excel;numpy;python;sql;pandas
+197,ML Engineer,mid,Warsaw,2650,pytorch;python;pandas
+198,Data Engineer,mid,Remote,2400,python;sql;docker;airflow
+199,Frontend Developer,mid,Tallinn,2500,html;angular;css;rest;typescript
+200,DevOps Engineer,junior,Berlin,1550,terraform;aws;linux;ci/cd;python
+201,Data Analyst,senior,Vilnius,4300,sql;statistics;excel;python;numpy
+202,DevOps Engineer,senior,Berlin,4850,docker;linux;ci/cd
+203,Data Engineer,mid,Warsaw,2850,kafka;spark;python
+204,DevOps Engineer,mid,Remote,2600,python;terraform;kubernetes
+205,ML Engineer,mid,Remote,2400,numpy;python;scikit-learn
+206,Frontend Developer,senior,Berlin,3700,typescript;html;javascript;react;rest;angular
+207,ML Engineer,junior,Riga,1100,numpy;scikit-learn;python;pandas;pytorch
+208,Data Engineer,mid,Berlin,2800,sql;kafka;airflow
+209,ML Engineer,senior,Warsaw,3750,python;sql;scikit-learn;numpy;pytorch;pandas
+210,Frontend Developer,senior,Remote,3900,git;javascript;rest
+211,ML Engineer,junior,Berlin,1200,numpy;python;sql
+212,Frontend Developer,mid,Remote,2650,javascript;react;html;typescript
+213,Backend Developer,junior,Remote,1800,spring;docker;python;rest;kafka;git
+214,DevOps Engineer,junior,Berlin,1550,terraform;ci/cd;git;kubernetes;linux
+215,Backend Developer,junior,Warsaw,1500,spring;sql;django;git;python;kafka
+216,Data Engineer,mid,Riga,2500,aws;kafka;pandas;spark;docker;sql
+217,DevOps Engineer,senior,Vilnius,2550,docker;python;kubernetes;terraform;aws
+218,Data Engineer,mid,Tallinn,2050,airflow;kafka;pandas;spark;python;sql
+219,Data Analyst,mid,Berlin,3200,pandas;sql;power bi
+220,ML Engineer,mid,Remote,3400,pandas;pytorch;python;scikit-learn;numpy;docker
+221,Frontend Developer,junior,Riga,1400,git;angular;html
+222,Data Engineer,mid,Vilnius,2850,docker;kafka;python
+223,Data Engineer,mid,Vilnius,2650,docker;airflow;aws;pandas;sql
+224,ML Engineer,junior,Warsaw,1500,scikit-learn;pytorch;numpy;docker;python
+225,Data Analyst,senior,Berlin,3500,statistics;excel;python;sql;numpy
+226,DevOps Engineer,junior,Warsaw,1250,linux;python;terraform
+227,DevOps Engineer,mid,Vilnius,2550,terraform;linux;docker;python;kubernetes
+228,Frontend Developer,mid,Tallinn,2700,javascript;rest;css
+229,ML Engineer,mid,Riga,3100,sql;pytorch;scikit-learn
+230,Data Analyst,junior,Vilnius,1200,statistics;python;power bi;excel
+231,Data Engineer,senior,Riga,5300,airflow;docker;sql;kafka;python
+232,DevOps Engineer,senior,Remote,3450,terraform;python;git
+233,ML Engineer,mid,Berlin,2450,python;sql;numpy;pandas;docker;scikit-learn
+234,Data Engineer,mid,Tallinn,2300,pandas;spark;kafka
+235,Data Engineer,junior,Vilnius,1550,kafka;sql;airflow;pandas;aws;spark
+236,Backend Developer,junior,Warsaw,1250,java;rest;sql;git
+237,Backend Developer,senior,Vilnius,3150,python;java;spring;sql;git;django
+238,Data Analyst,junior,Berlin,1400,sql;statistics;excel
+239,Frontend Developer,mid,Tallinn,2750,css;angular;git;typescript
+240,Data Analyst,senior,Riga,4350,excel;python;pandas;numpy;sql
+241,Frontend Developer,senior,Vilnius,4150,angular;css;rest
+242,Data Analyst,mid,Warsaw,2400,sql;numpy;python;excel;statistics
+243,Frontend Developer,junior,Berlin,1150,react;html;javascript;angular;rest
+244,Data Analyst,junior,Vilnius,1350,python;excel;sql;pandas;statistics;numpy
+245,Frontend Developer,mid,Remote,2950,react;typescript;css;javascript
+246,Data Engineer,mid,Berlin,1850,airflow;sql;aws;kafka
+247,Data Analyst,junior,Riga,1100,statistics;numpy;power bi
+248,DevOps Engineer,senior,Riga,4500,terraform;python;ci/cd;linux;docker
+249,Data Engineer,senior,Riga,2350,spark;kafka;docker;pandas;sql;python
+250,Frontend Developer,mid,Berlin,2150,html;css;angular
+251,Backend Developer,junior,Warsaw,1750,rest;git;python;sql
+252,Data Engineer,mid,Berlin,1900,python;sql;pandas;kafka
+253,Frontend Developer,junior,Tallinn,1700,css;rest;javascript;html;git
+254,Backend Developer,senior,Remote,3550,django;postgresql;spring;python;sql;git
+255,Frontend Developer,junior,Riga,1200,rest;angular;css
+256,Backend Developer,mid,Remote,2550,django;postgresql;kafka;java
+257,DevOps Engineer,mid,Warsaw,2850,aws;python;docker;linux;terraform;git
+258,Backend Developer,mid,Berlin,2150,git;postgresql;rest;spring;django
+259,Data Analyst,senior,Vilnius,5350,pandas;power bi;sql
+260,Data Engineer,mid,Vilnius,2350,docker;python;aws
+261,Backend Developer,junior,Warsaw,1200,django;python;postgresql;java
+262,ML Engineer,junior,Tallinn,1500,python;docker;pytorch
+263,ML Engineer,mid,Vilnius,2600,pytorch;python;pandas
+264,Backend Developer,junior,Berlin,1400,rest;sql;java;python;docker
+265,Data Analyst,junior,Berlin,1750,excel;python;power bi;sql
+266,Data Analyst,junior,Warsaw,1050,statistics;power bi;pandas
+267,DevOps Engineer,mid,Berlin,2100,python;kubernetes;terraform;aws
+268,Data Engineer,mid,Berlin,2700,python;sql;spark;kafka;aws
+269,DevOps Engineer,mid,Vilnius,2450,docker;aws;kubernetes;ci/cd;python;linux
+270,Data Analyst,junior,Berlin,1500,sql;power bi;python
+271,Data Analyst,mid,Berlin,2150,power bi;excel;statistics
+272,Frontend Developer,senior,Vilnius,4800,git;react;html;rest
+273,ML Engineer,junior,Remote,1450,sql;pytorch;python;scikit-learn;numpy
+274,Frontend Developer,mid,Berlin,2000,javascript;angular;css
+275,Backend Developer,mid,Tallinn,2950,git;docker;java;postgresql
+276,ML Engineer,mid,Tallinn,2100,scikit-learn;pytorch;docker;sql;pandas
+277,Backend Developer,senior,Warsaw,4200,git;spring;docker;java;django;sql
+278,DevOps Engineer,junior,Vilnius,1150,ci/cd;python;terraform;kubernetes;aws
+279,Data Engineer,senior,Berlin,3350,python;pandas;spark
+280,Data Analyst,mid,Riga,2400,power bi;numpy;excel;statistics;sql;pandas
+281,DevOps Engineer,mid,Remote,2200,docker;ci/cd;git;terraform;kubernetes;python
+282,DevOps Engineer,senior,Warsaw,4350,linux;git;python;ci/cd
+283,DevOps Engineer,senior,Berlin,5100,kubernetes;git;aws;ci/cd;terraform
+284,Frontend Developer,junior,Berlin,1300,html;git;css;angular;typescript
+285,Data Analyst,senior,Riga,4700,power bi;sql;excel;statistics
+286,Data Analyst,mid,Riga,2750,statistics;excel;python
+287,Data Analyst,mid,Vilnius,2100,pandas;excel;python
+288,Frontend Developer,mid,Vilnius,2300,react;css;typescript;angular;javascript
+289,Frontend Developer,mid,Warsaw,2800,javascript;rest;git
+290,DevOps Engineer,mid,Tallinn,3000,docker;ci/cd;terraform
+291,Frontend Developer,mid,Riga,3200,css;typescript;javascript;react;html
+292,Data Analyst,junior,Warsaw,1000,python;numpy;sql;excel;pandas;statistics
+293,Backend Developer,mid,Warsaw,2800,postgresql;python;sql;docker
+294,Data Analyst,mid,Remote,2300,excel;python;sql;numpy;pandas
+295,DevOps Engineer,junior,Warsaw,1500,python;ci/cd;linux;docker;kubernetes
+296,Frontend Developer,junior,Berlin,1450,git;css;react;javascript;html
+297,Data Engineer,mid,Warsaw,2200,sql;airflow;spark
+298,Data Analyst,mid,Remote,2450,python;pandas;numpy;statistics;power bi;excel
+299,Frontend Developer,junior,Remote,1500,react;css;angular;html;typescript
+300,Data Engineer,mid,Vilnius,2900,aws;airflow;pandas;sql
